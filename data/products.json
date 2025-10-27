@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "name": "Apple",
+    "description": "Fresh fruit",
+    "date": "2025-10-30",
+    "category": "food",
+    "isExpired": false
+  },
+  {
+    "id": 2,
+    "name": "banana",
+    "description": "Yellow fruit",
+    "date": "2025-10-30",
+    "category": "food"
+  }
+]
