@@ -2,7 +2,6 @@ import http from 'http';
 import fs from 'fs/promises';
 import url from 'url';
 import querystring from 'querystring';
-import { error } from 'console';
 const PORT = 3000
 
 const server = http.createServer(async (req, res) => {
